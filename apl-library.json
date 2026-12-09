@@ -1,20 +1,20 @@
 {
-  "name": "py_walk",
-  "package": "py-walk",
-  "version": "1.0.0",
-  "title": "مكتبة py_walk — مكتبة py_walk للغة APL للغة APL",
-  "description": "مكتبة py_walk للغة APL. كلمات عربية للغة APL تلف حزمة py_walk.",
-  "entry": "py_walk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py-walk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py_walk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py_walk"
+ "name": "py_walk",
+ "package": "py-walk",
+ "version": "1.0.0",
+ "title": "مكتبة py_walk للغة APL",
+ "description": "مكتبة py_walk للغة APL. كلمات عربية للغة APL تلف حزمة py_walk.",
+ "entry": "py_walk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py-walk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py_walk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py_walk"
 }
